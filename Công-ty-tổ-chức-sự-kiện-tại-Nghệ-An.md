@@ -3,7 +3,7 @@
 Khi đến với [**Công ty sự kiện tại Nghệ An**](http://sukienbacmientrung.com) bạn sẽ được chúng tôi lên kế hoạch, phác thảo quy trình chương trình bạn dự định tổ chức và báo giá chi tiết cho bạn để giúp bạn dễ hình dung sự kiện của mình hơn. Với đội ngũ nhân viên chuyên lắp đặt các chương trình lớn chúng tôi tự hào sẽ mang tới cho các bạn một sự kiện thành công nhất có thể.
 
 Dưới đây là một số hình ảnh lắp đặt mà **công ty tổ chức sự kiện tại Nghệ An** đã thực hiện cho các đơn vị đối tác mời các bạn tham khảo thêm để có thêm những đánh giá về độ chuyên nghiệp của công ty chúng tôi.<br/>
->>> [Cho thuê bàn ghế tại Nghệ An](https://www.linkedin.com/pulse/cho-thuê-bàn-ghế-sự-kiện-uy-tín-tại-nghệ-sự-kiện-nghệ-an/)
+Xem thêm: [Cho thuê bàn ghế tại Nghệ An](https://www.linkedin.com/pulse/cho-thuê-bàn-ghế-sự-kiện-uy-tín-tại-nghệ-sự-kiện-nghệ-an/)
 ![Công ty tổ chức sự kiện tại Nghệ an](http://sukiennghean.zohosites.com/cong-ty-to-chuc-su-kien-tai-nghe-an-2.jpg)<br/>
 Đây là nhà bạt sự kiện đẹp với tông màu chủ đạo là trắng và đỏ đang được nhiều các đơn vị lựa chọn
 ![công ty tổ chức sự kiện tại Nghệ An](http://sukiennghean.vn/wp-content/uploads/2018/01/cho-thue-am-thanh-gia-re-e1516263477329.jpg)<br/>
